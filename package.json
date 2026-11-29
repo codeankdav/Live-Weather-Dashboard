@@ -1,0 +1,9 @@
+{
+  "name": "weathernow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A live weather dashboard using Open-Meteo and the Fetch API.",
+  "scripts": {
+    "dev": "python3 -m http.server 5500"
+  }
+}
